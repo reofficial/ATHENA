@@ -56,7 +56,7 @@ qwen_base_model_id  = "Qwen/Qwen3.5-2B"   # base for the LoRA adapter below
 qwen_adapter_path   = "./UWBENCH_finetuned_model_LoRA8_DoRATrue_Qwen3.5VL2B_PreprocessingTrue"
 
 # ── Gemma (Google API – not loaded locally) ───────────────────────────────────
-GOOGLE_API_KEY = "AIzaSyDTMk2QrQGJj_OS6ji39AYlyoSOtjAK7dw"   # <-- fill in your key
+GOOGLE_API_KEY = ""   # <-- fill in your key. old leaked API key now disabled
 GEMMA_MODEL    = "gemma-3-27b-it"
 
 
