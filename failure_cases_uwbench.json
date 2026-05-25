@@ -1,0 +1,47 @@
+{
+  "Diver0010151.jpg": {
+    "prediction": "An underwater scene shows a sandy seabed on the left transitioning to a rocky reef slope on the right under slightly hazy water. A single large diver with full scuba gear occupies the left-center of the frame, positioned just above the sand near the edge of the reef. The diver\u2019s mask and fins are clearly visible, and a stream of bubbles rises above the head. The right side is dominated by uneven rock and coral outcrops, while the left side is mostly open sand. Overall, the view captures one diver against a mixed sandy\u2013rocky bottom.",
+    "references": [
+      "A blue underwater scene shows a rocky reef stretching along the right side with a lighter, open seabed to the left. One large diver in scuba gear is positioned near the center-left beside the reef, angled slightly diagonally. Air bubbles rise above the diver. Overall, the view suggests a reef edge with moderate clarity."
+    ],
+    "BLEU-4": 0.0693569531709266,
+    "ROUGE-L": 0.3248437138226441,
+    "CIDEr": 4.565338689503505e-11
+  },
+  "Graysby0570133.jpg": {
+    "prediction": "A clear-water coral reef scene fills the frame, dominated by dense branching hard corals with pale, knobby textures. A single small graysby with a mottled, spotted body is visible among the coral branches in the lower-left to center area. The background shows open blue water beyond the reef structure. No artificial objects are apparent.",
+    "references": [
+      "A clear coral reef scene shows a large mound of branching hard corals occupying most of the right side, with open blue water on the left. The coral surface has many lobed and finger-like projections with patches of fine algae and several bright orange encrusting areas. A single small graysby with a spotted body is tucked among the coral along the lower-left portion of the frame. Numerous tiny specks, likely small fish or particles, are scattered in the water column. Overall, the view centers on the complex coral structure with one clearly visible graysby."
+    ],
+    "BLEU-4": 0.09999545536079793,
+    "ROUGE-L": 0.3092522179974651,
+    "CIDEr": 2.403063696276365e-10
+  },
+  "Cuttlefish0920011.jpeg": {
+    "prediction": "A clear underwater scene shows a rocky seabed covered with patches of algae and encrusting growth. At the center, a single large cuttlefish dominates the view, its elongated mantle stretching vertically from near the top to the bottom of the frame. The animal\u2019s skin appears mottled with fine lines and small spots, and two rounded fins are visible along its sides. The background consists of uneven rock and algae-covered surfaces with no obvious artificial structures. Overall, the image centers on one prominent cuttlefish against a natural rocky bottom.",
+    "references": [
+      "A rocky seabed covered with dense macroalgae is shown in clear underwater conditions. A small cuttlefish occupies the center of the frame close to the algae-coated rocks. Its mantle appears elongated with pronounced vertical ridges and a rounded head. No other animals or artificial structures are apparent in the view."
+    ],
+    "BLEU-4": 0.04762865269603515,
+    "ROUGE-L": 0.24400000000000002,
+    "CIDEr": 8.766085964265257e-10
+  },
+  "BicolorAngelfish0260008.png": {
+    "prediction": "A coral reef scene shows dense, branching hard corals with knobby textures covering most of the frame. A single bicolorangelfish is visible near the lower center, close to the coral heads. The water appears clear enough to reveal fine surface details on the corals. No artificial structures are visible.",
+    "references": [
+      "A coral-reef scene fills the frame with dense hard corals and textured surfaces under dim underwater light. A broad, plate-like coral occupies the upper-left, while clusters of knobby, rounded coral heads dominate the right side, creating a darker crevice between them. In the bottom-middle, a small bicolorangelfish with a distinctly two-toned body is visible against the dark gap between the corals. The substrate is primarily coral with little exposed rock, and no artificial structures are evident. The single angelfish stands out against the patterned coral background."
+    ],
+    "BLEU-4": 5.6995198418623e-06,
+    "ROUGE-L": 0.2117565378384633,
+    "CIDEr": 2.1956743104005147e-09
+  },
+  "CopperbandButterflyfish0800150.png": {
+    "prediction": "A clear coral-reef scene shows a sandy seabed with scattered coral heads and branching soft corals. A single large copperbandbutterflyfish dominates the center-left, displaying bold vertical bands and a pointed snout. Branching coral clusters occupy the lower-right foreground, while darker reef structure fills the background. The composition highlights the fish against the textured sand and coral backdrop.",
+    "references": [
+      "A clear coral reef scene shows a rocky backdrop with branching corals in the foreground and right side. One small copperbandbutterflyfish is centered in the frame, displaying bold vertical bands and a distinct round dark eyespot near the rear of its body. Branching coral structures occupy the bottom-right and upper-right areas, while darker rock fills much of the left background. The fish\u2019s disk-shaped body and long, narrow snout stand out against the dark surroundings. Overall, it is a bright, well-lit view of a coral-rich reef with a single prominent fish."
+    ],
+    "BLEU-4": 0.09046876408906972,
+    "ROUGE-L": 0.35305466237942124,
+    "CIDEr": 2.9201735705955535e-07
+  }
+}

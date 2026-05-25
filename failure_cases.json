@@ -1,0 +1,67 @@
+{
+  "uic_img_1533.jpg": {
+    "prediction": "There are many corals growing on the reefs at the seafloor .",
+    "references": [
+      "A tawny coral grows on a reef in the water .",
+      "A tawny coral grows on a reef in the water .",
+      "A tawny coral grows on a reef in the water .",
+      "A tawny coral grows on a reef in the water .",
+      "A tawny coral grows on a reef in the water ."
+    ],
+    "BLEU-4": 7.08885680157797e-13,
+    "ROUGE-L": 0.2629310344827586,
+    "CIDEr": 0.01815590110571732
+  },
+  "uic_img_1657.jpg": {
+    "prediction": "A close-up of a sea turtle lying on the seafloor .",
+    "references": [
+      "Some round stone piers are piled on the seabed and covered with seaweed .",
+      "There are several round stone piers on the seabed with some seaweed growing on them .",
+      "Some ancient circular stone piers are stacked on the seabed .",
+      "There are some seaweed growing on the seabed around the stone piers on the seabed .",
+      "There are many seaweeds growing on the seabed ."
+    ],
+    "BLEU-4": 4.4116293584506874e-09,
+    "ROUGE-L": 0.3055091819699499,
+    "CIDEr": 0.018374285349327373
+  },
+  "uic_img_3133.jpg": {
+    "prediction": "The seabed is covered with white sand and gravel .",
+    "references": [
+      "Green seaweed grows on the flat seabed .",
+      "A fish swims in the water near the seabed where seaweed grows .",
+      "Some seaweed grows on the flat seabed .",
+      "A fish swims in green seawater .",
+      "There are some seaweeds growing on the seabed ."
+    ],
+    "BLEU-4": 7.93688092513584e-13,
+    "ROUGE-L": 0.22676579925650556,
+    "CIDEr": 0.02723462241643632
+  },
+  "uic_img_1940.jpg": {
+    "prediction": "A group of small fish swim in the blue water above the coral at the seafloor .",
+    "references": [
+      "A large spotted fish is in an area enclosed by a network structure .",
+      "There is a large spotted fish and several small fish in the network structure deep in the sea .",
+      "A large spotted fish is in an area enclosed by a network structure .",
+      "The network structure of the seabed caught some fish .",
+      "The square network structure of the seabed contains some fish ."
+    ],
+    "BLEU-4": 3.6369679794313603e-09,
+    "ROUGE-L": 0.33002705139765554,
+    "CIDEr": 0.04360920083889422
+  },
+  "uic_img_2602.jpg": {
+    "prediction": "There are many golden corals growing on the seabed .",
+    "references": [
+      "A close-up of a yellow coral in the sea .",
+      "A yellow coral grows on the seabed .",
+      "The bright yellow color of the coral contrasts sharply with the deep blue seawater .",
+      "A close-up of a yellow coral .",
+      "A small fish swims near yellow coral ."
+    ],
+    "BLEU-4": 0.26269098938469176,
+    "ROUGE-L": 0.4535315985130111,
+    "CIDEr": 0.05270795742726538
+  }
+}
